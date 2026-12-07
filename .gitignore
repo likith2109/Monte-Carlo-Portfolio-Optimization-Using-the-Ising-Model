@@ -1,0 +1,17 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime generated Streamlit live figures
+figures/live/
+
+# Streamlit secrets & OS metadata
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
